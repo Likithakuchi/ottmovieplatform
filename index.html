@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Netflix — Watch TV Shows Online, Watch Movies Online. Stream thousands of Indian and global titles in stunning quality.">
+    <meta name="theme-color" content="#141414">
+    <title>Netflix | Watch TV Shows Online, Watch Movies Online</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ─── SVG Sprite Sheet ─── -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+        <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+        <symbol id="icon-bell" viewBox="0 0 24 24"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 01-3.46 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="icon-play" viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21" fill="currentColor"/></symbol>
+        <symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><line x1="12" y1="16" x2="12" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="8" r="0.5" fill="currentColor" stroke="currentColor" stroke-width="1"/></symbol>
+        <symbol id="icon-plus" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><line x1="5" y1="12" x2="19" y2="12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24"><polyline points="20,6 9,17 4,12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+        <symbol id="icon-heart-filled" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" fill="currentColor"/></symbol>
+        <symbol id="icon-star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" fill="currentColor"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><polyline points="15,18 9,12 15,6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><polyline points="9,6 15,12 9,18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="icon-close" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><polygon points="11,5 6,9 2,9 2,15 6,15 11,19" fill="currentColor"/><path d="M15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+        <symbol id="icon-volume-off" viewBox="0 0 24 24"><polygon points="11,5 6,9 2,9 2,15 6,15 11,19" fill="currentColor"/><line x1="23" y1="9" x2="17" y2="15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="17" y1="9" x2="23" y2="15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+        <symbol id="icon-fullscreen" viewBox="0 0 24 24"><polyline points="15,3 21,3 21,9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="9,21 3,21 3,15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="21" y1="3" x2="14" y2="10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="3" y1="21" x2="10" y2="14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+        <symbol id="icon-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+        <symbol id="icon-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+        <symbol id="icon-menu" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="3" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+        <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><polyline points="12,6 12,12 16,14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16" rx="1" fill="currentColor"/><rect x="14" y="4" width="4" height="16" rx="1" fill="currentColor"/></symbol>
+        <symbol id="icon-subtitles" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><text x="7" y="15" font-size="7" fill="currentColor" font-family="sans-serif" font-weight="bold">CC</text></symbol>
+        <symbol id="icon-trending" viewBox="0 0 24 24"><polyline points="23,6 13.5,15.5 8.5,10.5 1,18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="17,6 23,6 23,12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="icon-film" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><line x1="7" y1="2" x2="7" y2="22" stroke="currentColor" stroke-width="2"/><line x1="17" y1="2" x2="17" y2="22" stroke="currentColor" stroke-width="2"/><line x1="2" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2"/></symbol>
+        <symbol id="icon-tv" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><polyline points="17,2 12,7 7,2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="icon-bookmark" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+        <symbol id="icon-edit" viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+        <symbol id="icon-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4" fill="none" stroke="currentColor" stroke-width="2"/><polyline points="16,17 21,12 16,7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="21" y1="12" x2="9" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+        <symbol id="icon-skip-forward" viewBox="0 0 24 24"><polygon points="5,4 15,12 5,20" fill="currentColor"/><line x1="19" y1="5" x2="19" y2="19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+    </svg>
+
+    <!-- ─── Notification Panel ─── -->
+    <div id="notification-panel" class="hidden" aria-label="Notifications">
+        <div class="notif-header">
+            <h3>Notifications</h3>
+            <button id="notif-clear" class="notif-clear-btn">Clear All</button>
+        </div>
+        <div class="notification-list" id="notification-list"></div>
+    </div>
+
+    <!-- ─── Header ─── -->
+    <header id="main-header" role="banner">
+        <div class="header-inner">
+            <div class="header-left">
+                <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+                    <svg><use href="#icon-menu"/></svg>
+                </button>
+                <a href="#home" class="logo" aria-label="Netflix Home">
+                    <svg class="logo-svg" viewBox="0 0 100 100" style="width: 20px; height: 26px; flex-shrink: 0;"><path d="M 20 0 L 38 0 L 38 92 L 20 85 Z" fill="#b20710" /><path d="M 62 0 L 80 0 L 80 85 L 62 92 Z" fill="#b20710" /><path d="M 20 0 L 62 100 L 80 100 L 38 0 Z" fill="#e50914" /></svg>
+                    <span class="logo-text">NETFLIX</span>
+                </a>
+                <nav class="main-nav" id="main-nav" role="navigation" aria-label="Main navigation">
+                    <a href="#home" class="nav-link active" data-page="home">Home</a>
+                    <a href="#movies" class="nav-link" data-page="movies">Movies</a>
+                    <a href="#tvshows" class="nav-link" data-page="tvshows">TV Shows</a>
+                    <a href="#popular" class="nav-link" data-page="popular">New &amp; Popular</a>
+                    <a href="#mylist" class="nav-link" data-page="mylist">My List</a>
+                </nav>
+            </div>
+            <div class="header-right">
+                <button class="header-btn" id="search-btn" aria-label="Search">
+                    <svg><use href="#icon-search"/></svg>
+                </button>
+                <button class="header-btn notif-trigger" id="notif-btn" aria-label="Notifications">
+                    <svg><use href="#icon-bell"/></svg>
+                    <span class="notif-badge" id="notif-badge">3</span>
+                </button>
+                <div class="user-menu" id="user-menu">
+                    <button class="user-avatar-btn" id="user-avatar-btn" aria-label="User menu">
+                        <div class="avatar-circle">G</div>
+                        <svg class="avatar-caret"><use href="#icon-chevron-right"/></svg>
+                    </button>
+                    <div class="user-dropdown hidden" id="user-dropdown">
+                        <div class="dropdown-user-info">
+                            <div class="avatar-circle avatar-lg">G</div>
+                            <div><strong>Guest User</strong><br><small>Premium Plan</small></div>
+                        </div>
+                        <hr>
+                        <a href="#profile" class="dropdown-item"><svg><use href="#icon-user"/></svg> Profile</a>
+                        <a href="#settings" class="dropdown-item"><svg><use href="#icon-settings"/></svg> Settings</a>
+                        <hr>
+                        <a href="#" class="dropdown-item" id="logout-btn"><svg><use href="#icon-logout"/></svg> Sign Out</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ─── Mobile Nav Overlay ─── -->
+    <div class="mobile-nav-overlay hidden" id="mobile-nav-overlay">
+        <div class="mobile-nav-content">
+            <div class="mobile-nav-header">
+                <div class="logo" style="gap: var(--space-sm); align-items: center; margin-right: auto;">
+                    <svg class="logo-svg" viewBox="0 0 100 100" style="width: 20px; height: 26px; flex-shrink: 0;"><path d="M 20 0 L 38 0 L 38 92 L 20 85 Z" fill="#b20710" /><path d="M 62 0 L 80 0 L 80 85 L 62 92 Z" fill="#b20710" /><path d="M 20 0 L 62 100 L 80 100 L 38 0 Z" fill="#e50914" /></svg>
+                    <span class="logo-text" style="font-size: 22px;">NETFLIX</span>
+                </div>
+                <button id="mobile-nav-close" aria-label="Close menu"><svg><use href="#icon-close"/></svg></button>
+            </div>
+            <nav class="mobile-nav">
+                <a href="#home" data-page="home" class="active"><svg><use href="#icon-trending"/></svg> Home</a>
+                <a href="#movies" data-page="movies"><svg><use href="#icon-film"/></svg> Movies</a>
+                <a href="#tvshows" data-page="tvshows"><svg><use href="#icon-tv"/></svg> TV Shows</a>
+                <a href="#popular" data-page="popular"><svg><use href="#icon-star"/></svg> New &amp; Popular</a>
+                <a href="#mylist" data-page="mylist"><svg><use href="#icon-bookmark"/></svg> My List</a>
+                <hr>
+                <a href="#profile" data-page="profile"><svg><use href="#icon-user"/></svg> Profile</a>
+                <a href="#settings" data-page="settings"><svg><use href="#icon-settings"/></svg> Settings</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- ─── Search Overlay ─── -->
+    <div id="search-overlay" class="hidden" role="search" aria-label="Search content">
+        <div class="search-container">
+            <div class="search-input-wrapper">
+                <svg class="search-icon"><use href="#icon-search"/></svg>
+                <input type="text" id="search-input" placeholder="Search movies, shows, genres..." autocomplete="off" aria-label="Search">
+                <button class="search-close-btn" id="search-close" aria-label="Close search">
+                    <svg><use href="#icon-close"/></svg>
+                </button>
+            </div>
+            <div class="genre-filters" id="genre-filters"></div>
+            <div class="search-suggestions" id="search-suggestions">
+                <h4>Popular Searches</h4>
+                <div class="suggestion-tags" id="suggestion-tags"></div>
+            </div>
+            <div id="search-results" class="search-results-grid"></div>
+            <div id="search-empty" class="empty-state hidden">
+                <svg class="empty-icon"><use href="#icon-search"/></svg>
+                <h3>No results found</h3>
+                <p>Try a different search term or browse by genre.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ─── Hero Section ─── -->
+    <section id="hero-section" aria-label="Featured content">
+        <div class="hero-slides" id="hero-slides"></div>
+        <div class="hero-gradient-bottom"></div>
+        <div class="hero-gradient-left"></div>
+        <div class="hero-content" id="hero-content"></div>
+        <div class="hero-indicators" id="hero-indicators"></div>
+    </section>
+
+    <!-- ─── Main Content Area ─── -->
+    <main id="main-content" role="main"></main>
+
+    <!-- ─── Page: My List ─── -->
+    <section id="page-mylist" class="page-section hidden">
+        <div class="page-container">
+            <h1 class="page-title">My List</h1>
+            <p class="page-subtitle">Your saved movies and shows</p>
+            <div id="mylist-grid" class="content-grid"></div>
+            <div id="mylist-empty" class="empty-state hidden">
+                <svg class="empty-icon"><use href="#icon-bookmark"/></svg>
+                <h3>Your list is empty</h3>
+                <p>Add movies and shows to keep track of what you want to watch.</p>
+                <a href="#home" class="btn btn-primary">Browse Content</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── Page: Profile ─── -->
+    <section id="page-profile" class="page-section hidden">
+        <div class="page-container">
+            <div class="profile-header">
+                <div class="profile-avatar-large">G</div>
+                <div class="profile-info">
+                    <h1>Guest User</h1>
+                    <p class="profile-meta">Premium Member since 2024</p>
+                </div>
+                <a href="#settings" class="btn btn-outline"><svg><use href="#icon-edit"/></svg> Edit Profile</a>
+            </div>
+            <div class="profile-stats">
+                <div class="stat-card"><span class="stat-number" id="stat-watched">0</span><span class="stat-label">Watched</span></div>
+                <div class="stat-card"><span class="stat-number" id="stat-listed">0</span><span class="stat-label">In My List</span></div>
+                <div class="stat-card"><span class="stat-number" id="stat-hours">0</span><span class="stat-label">Hours Streamed</span></div>
+            </div>
+            <h2 class="section-heading">Watch History</h2>
+            <div id="profile-history" class="content-grid"></div>
+        </div>
+    </section>
+
+    <!-- ─── Page: Settings ─── -->
+    <section id="page-settings" class="page-section hidden">
+        <div class="page-container">
+            <h1 class="page-title">Settings</h1>
+            <div class="settings-group">
+                <h3>Playback</h3>
+                <div class="setting-item">
+                    <div class="setting-label"><span>Autoplay next episode</span><span class="setting-desc">Automatically play the next episode in a series</span></div>
+                    <label class="toggle-switch"><input type="checkbox" id="setting-autoplay" checked><span class="toggle-slider"></span></label>
+                </div>
+                <div class="setting-item">
+                    <div class="setting-label"><span>Default quality</span><span class="setting-desc">Choose your preferred streaming quality</span></div>
+                    <select id="setting-quality" class="setting-select"><option value="auto">Auto</option><option value="4k">4K Ultra HD</option><option value="1080p">Full HD (1080p)</option><option value="720p">HD (720p)</option></select>
+                </div>
+                <div class="setting-item">
+                    <div class="setting-label"><span>Subtitles</span><span class="setting-desc">Default subtitle language</span></div>
+                    <select id="setting-subs" class="setting-select"><option value="off">Off</option><option value="en">English</option><option value="es">Spanish</option><option value="fr">French</option></select>
+                </div>
+            </div>
+            <div class="settings-group">
+                <h3>Appearance</h3>
+                <div class="setting-item">
+                    <div class="setting-label"><span>Reduce motion</span><span class="setting-desc">Minimize animations throughout the app</span></div>
+                    <label class="toggle-switch"><input type="checkbox" id="setting-reduce-motion"><span class="toggle-slider"></span></label>
+                </div>
+            </div>
+            <div class="settings-group">
+                <h3>Data &amp; Privacy</h3>
+                <div class="setting-item">
+                    <div class="setting-label"><span>Clear watch history</span><span class="setting-desc">Remove all viewing history data</span></div>
+                    <button class="btn btn-outline btn-sm" id="clear-history-btn">Clear History</button>
+                </div>
+                <div class="setting-item">
+                    <div class="setting-label"><span>Clear My List</span><span class="setting-desc">Remove all saved titles from your list</span></div>
+                    <button class="btn btn-outline btn-sm" id="clear-list-btn">Clear List</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── Movie Detail Modal ─── -->
+    <div id="movie-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Movie details">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-content" id="modal-content">
+            <button class="modal-close" id="modal-close" aria-label="Close"><svg><use href="#icon-close"/></svg></button>
+            <div class="modal-hero" id="modal-hero"></div>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- ─── Video Player ─── -->
+    <div id="video-player" class="hidden" role="dialog" aria-label="Video player">
+        <div class="player-wrapper">
+            <canvas id="player-canvas"></canvas>
+            <div class="player-overlay" id="player-overlay">
+                <div class="player-top-bar">
+                    <button class="player-btn" id="player-back" aria-label="Go back"><svg><use href="#icon-chevron-left"/></svg></button>
+                    <span class="player-title" id="player-title"></span>
+                </div>
+                <div class="player-center">
+                    <button class="player-btn player-btn-large" id="player-play-pause" aria-label="Play or Pause">
+                        <svg class="pp-play"><use href="#icon-play"/></svg>
+                        <svg class="pp-pause hidden"><use href="#icon-pause"/></svg>
+                    </button>
+                </div>
+                <div class="player-skip-intro hidden" id="player-skip-intro">
+                    <button class="btn btn-outline btn-skip">Skip Intro</button>
+                </div>
+                <div class="player-bottom-bar">
+                    <div class="progress-row">
+                        <span class="player-time" id="player-current-time">0:00</span>
+                        <div class="progress-bar-track" id="progress-bar">
+                            <div class="progress-bar-fill" id="progress-filled"></div>
+                            <div class="progress-bar-thumb" id="progress-thumb"></div>
+                        </div>
+                        <span class="player-time" id="player-duration">2:15:00</span>
+                    </div>
+                    <div class="player-controls">
+                        <div class="player-controls-left">
+                            <button class="player-btn" id="player-play-btn" aria-label="Play">
+                                <svg class="pp-play"><use href="#icon-play"/></svg>
+                                <svg class="pp-pause hidden"><use href="#icon-pause"/></svg>
+                            </button>
+                            <button class="player-btn" id="player-skip-btn" aria-label="Skip forward"><svg><use href="#icon-skip-forward"/></svg></button>
+                            <button class="player-btn" id="player-volume-btn" aria-label="Volume"><svg class="vol-on"><use href="#icon-volume-up"/></svg><svg class="vol-off hidden"><use href="#icon-volume-off"/></svg></button>
+                            <input type="range" class="volume-slider" id="volume-slider" min="0" max="100" value="80" aria-label="Volume level">
+                        </div>
+                        <div class="player-controls-right">
+                            <button class="player-btn player-text-btn" id="player-speed-btn" aria-label="Playback speed"><span>1x</span></button>
+                            <button class="player-btn player-text-btn" id="player-quality-btn" aria-label="Quality"><span>HD</span></button>
+                            <button class="player-btn" id="player-subs-btn" aria-label="Subtitles"><svg><use href="#icon-subtitles"/></svg></button>
+                            <button class="player-btn" id="player-fullscreen-btn" aria-label="Fullscreen"><svg><use href="#icon-fullscreen"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="auto-next hidden" id="auto-next">
+                <div class="auto-next-card">
+                    <p>Next episode in <span id="next-countdown">10</span>s</p>
+                    <h4 id="next-episode-title">Episode 2: The Awakening</h4>
+                    <div class="auto-next-actions">
+                        <button class="btn btn-primary btn-sm" id="play-next-btn">Play Now</button>
+                        <button class="btn btn-outline btn-sm" id="cancel-next-btn">Cancel</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ─── Toast Notifications ─── -->
+    <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- ─── Footer ─── -->
+    <footer id="main-footer" role="contentinfo">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo logo" style="gap: var(--space-sm); align-items: center; margin-bottom: var(--space-md);">
+                        <svg class="logo-svg" viewBox="0 0 100 100" style="width: 20px; height: 26px; flex-shrink: 0;"><path d="M 20 0 L 38 0 L 38 92 L 20 85 Z" fill="#b20710" /><path d="M 62 0 L 80 0 L 80 85 L 62 92 Z" fill="#b20710" /><path d="M 20 0 L 62 100 L 80 100 L 38 0 Z" fill="#e50914" /></svg>
+                        <span class="logo-text">NETFLIX</span>
+                    </div>
+                    <p class="footer-desc">Your premium destination for movies, TV shows, and exclusive original content. Stream thousands of Indian and global titles in stunning quality.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Twitter">&#120143;</a>
+                        <a href="#" class="social-link" aria-label="Instagram">&#9673;</a>
+                        <a href="#" class="social-link" aria-label="YouTube">&#9654;</a>
+                        <a href="#" class="social-link" aria-label="Discord">&#9830;</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="#">About Us</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Press</a>
+                        <a href="#">Blog</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <a href="#">Help Center</a>
+                        <a href="#">Contact Us</a>
+                        <a href="#">FAQ</a>
+                        <a href="#">Community</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Legal</h4>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Settings</a>
+                        <a href="#">Accessibility</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Netflix Entertainment. All rights reserved.</p>
+                <p class="footer-tagline">Stream. Discover. Experience.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
