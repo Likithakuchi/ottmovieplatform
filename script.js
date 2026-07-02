@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════
-   NETFLIX — Premium Streaming Platform
+   LKMax — Premium Streaming Platform
    Application Logic (ES6 Vanilla JavaScript)
    ═══════════════════════════════════════════════════════════ */
 
@@ -95,7 +95,7 @@ const ROW_DEFINITIONS = [
     { id: "tamil",         title: "Tamil Blockbusters", icon: "film",     filter: (m) => m.language === "Tamil" },
     { id: "kannada",       title: "Kannada Hits",       icon: "film",     filter: (m) => m.language === "Kannada" },
     { id: "english",       title: "English Hollywood",  icon: "film",     filter: (m) => m.language === "English" },
-    { id: "popular",       title: "Popular on Netflix", icon: "star",     filter: (m) => m.rating >= 8.0 },
+    { id: "popular",       title: "Popular on LKMax", icon: "star",     filter: (m) => m.rating >= 8.0 },
     { id: "action",        title: "Action & Thriller",  icon: "film",     filter: (m) => m.genres.some(g => ["Action","Thriller"].includes(g)) },
     { id: "drama",         title: "Drama & Romance",    icon: "film",     filter: (m) => m.genres.some(g => ["Drama","Romance"].includes(g)) },
 ];
@@ -106,9 +106,9 @@ const state = {
     heroIndex: 0,
     heroTimer: null,
     heroMovies: [],
-    myList: JSON.parse(localStorage.getItem('netflix_mylist') || '[]'),
-    continueWatching: JSON.parse(localStorage.getItem('netflix_continue') || '[]'),
-    watchHistory: JSON.parse(localStorage.getItem('netflix_history') || '[]'),
+    myList: JSON.parse(localStorage.getItem('lkmax_mylist') || '[]'),
+    continueWatching: JSON.parse(localStorage.getItem('lkmax_continue') || '[]'),
+    watchHistory: JSON.parse(localStorage.getItem('lkmax_history') || '[]'),
     searchQuery: '',
     activeGenre: null,
     playerState: { playing: false, progress: 0, volume: 80, speed: 1, muted: false, movieId: null, animFrame: null },
@@ -141,9 +141,9 @@ function getGenrePalette(genres) {
 }
 
 function saveState() {
-    localStorage.setItem('netflix_mylist', JSON.stringify(state.myList));
-    localStorage.setItem('netflix_continue', JSON.stringify(state.continueWatching));
-    localStorage.setItem('netflix_history', JSON.stringify(state.watchHistory));
+    localStorage.setItem('lkmax_mylist', JSON.stringify(state.myList));
+    localStorage.setItem('lkmax_continue', JSON.stringify(state.continueWatching));
+    localStorage.setItem('lkmax_history', JSON.stringify(state.watchHistory));
 }
 
 function isInMyList(id) { return state.myList.includes(id); }
@@ -1360,7 +1360,7 @@ function init() {
         renderContentRows('main-content', ROW_DEFINITIONS);
     }
 
-    console.log('%c✦ NETFLIX %cStreaming Platform Loaded', 'color:#e50914;font-size:20px;font-weight:bold;', 'color:#b3b3b3;font-size:14px;');
+    console.log('%c✦ LKMax %cStreaming Platform Loaded', 'color:#e50914;font-size:20px;font-weight:bold;', 'color:#b3b3b3;font-size:14px;');
 }
 
 // Start the app
